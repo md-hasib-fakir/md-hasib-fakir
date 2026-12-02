@@ -1,4 +1,4 @@
-# 🎓 Hi, I'm Md. Hasib Fakir 👋
+# 🎓 Hi, I'm Hasib👋
 ### Software Engineer | Machine Learning Enthusiast
 
 I am a final-year Computer Science and Engineering student at BUBT. My core focus lies in Software Engineering, Backend Development, and Machine Learning, with a strong passion for building intelligent systems and solving complex computational problems.
